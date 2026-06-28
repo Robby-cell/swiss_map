@@ -24,16 +24,14 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-swiss_map = { git = "https://github.com/your-repo/swiss_map" }
-# Or, if published to crates.io:
-# swiss_map = "0.1"
+swiss_map = { git = "https://github.com/Robby-cell/swiss_map" }
 ```
 
 To enable nightly-only features (like the standard `std::alloc::Allocator` trait):
 
 ```toml
 [dependencies]
-swiss_map = { version = "0.1", features = ["nightly"] }
+swiss_map = { git = "...", features = ["nightly"] }
 ```
 
 ## Usage
@@ -112,7 +110,7 @@ Enable the `nightly` feature in `Cargo.toml`. The crate will automatically re-ex
 
 ```toml
 [dependencies]
-swiss_map = { version = "0.1", features = ["nightly"] }
+swiss_map = { git = "...", features = ["nightly"] }
 ```
 
 ## Implementation Details
