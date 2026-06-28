@@ -1,0 +1,24 @@
+[package]
+name = "swiss_map"
+version = "0.1.0"
+edition = "2024"
+
+description = "High-performance flat hash map (Swiss table), drop-in replacement for std HashMap"
+keywords = ["hashmap", "swiss-table", "simd", "performance"]
+categories = ["data-structures"]
+
+# ── features
+[features]
+default = []
+
+# Activate real nightly `allocator_api` + `slice_ptr_get`.
+# Without this flag the crate still compiles on stable Rust using the
+# built-in allocator compatibility shim.
+nightly = []
+
+[dependencies]
+ahash = { version = "0.8.12", default-features = true }
+
+# ── dev-dependencies
+[dev-dependencies]
+# none needed – the test suite is self-contained
